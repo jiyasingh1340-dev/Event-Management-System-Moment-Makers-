@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Moment Makers</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<div class="logo">
+<h2>🎟️ Moment Makers</h2>
+</div>
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#events">Events</a>
+<a href="#ticket">Tickets</a>
+<a href="#login">Login</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section class="hero" id="home">
+<h1 id="mainText">
+Create Moments Through Events
+</h1>
+<p>
+Discover events and book your experience
+</p>
+<button onclick="changeText()">
+Explore Events
+</button>
+</section>
+
+<section id="about">
+<h2>About Us</h2>
+<p>
+<p>
+Moment Makers is an Event Management System designed to help users discover events, book tickets, and explore different experiences in one place. This project provides a simple and user-friendly platform for event management.
+</p>
+</p>
+</section>
+
+<section id="events">
+<h2>Upcoming Events</h2>
+<div class="cards">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30">
+<h3>Music Concert</h3>
+<p>Live performances and fun.</p>
+<button onclick="book('Music Concert')">
+Book
+</button>
+
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1511578314322-379afb476865">
+<h3>Tech Fest</h3>
+<p>Technology and innovation.</p>
+<button onclick="book('Tech Fest')">
+Book
+</button>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1505373877841-8d25f7d46678">
+<h3>Startup Meetup</h3>
+<p>Networking opportunities.</p>
+<button onclick="book('Startup Meetup')">
+Book
+</button>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1515169067868-5387ec356754">
+<h3>Food Festival</h3>
+<p>Food and entertainment.</p>
+<button onclick="book('Food Festival')">
+Book
+</button>
+</div>
+</div>
+<p id="msg"></p>
+</section>
+
+<section id="ticket">
+<h2>Ticket Booking</h2>
+<select>
+<option>General</option>
+<option>VIP</option>
+<option>Student</option>
+</select>
+<button>
+Generate Ticket
+</button>
+</section>
+
+<section id="login">
+<h2>Login</h2>
+<input id="email" placeholder="Email">
+<input type="password" placeholder="Password">
+<button onclick="subscribe()">
+Login
+</button>
+<p id="subMsg"></p>
+</section>
+
+<section id="contact">
+<h2>Contact</h2>
+<p>Email: momentmakers@gmail.com</p>
+<p>Phone: +91 7042983341</p>
+</section>
+
+<footer>
+Made by Payal ❤️
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
